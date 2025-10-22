@@ -1,0 +1,222 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4CAF50, #2196F3);
+    color: white;
+    min-height: 100vh;
+    animation: mover 10s infinite alternate ease-in-out;
+}
+
+@keyframes mover {
+    from {
+        background-position: 0% 50%;
+    }
+    to {
+        background-position: 100% 50%;
+    }
+}
+
+.contenedor,
+.contenedor-crud {
+    text-align: center;
+    padding: 30px;
+}
+
+.subtitulo {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.login-box,
+.form-producto {
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s;
+}
+
+.login-box:hover,
+.form-producto:hover {
+    transform: scale(1.05);
+}
+
+input,
+button {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}
+
+button {
+    background: #ff9800;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #f57c00;
+}
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-editar,
+.btn-eliminar,
+.boton,
+.boton-cancelar {
+    padding: 6px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin: 3px;
+    display: inline-block;
+}
+
+.btn-editar {
+    background: #2196F3;
+}
+
+.btn-eliminar {
+    background: #f44336;
+}
+
+.boton {
+    background: #4CAF50;
+}
+
+.boton-cancelar {
+    background: #9E9E9E;
+}
+
+.editar-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+
+/* Estilos para tienda y tarjetas */
+
+.productos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 20px
+}
+
+.producto-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 12px;
+    border-radius: 10px;
+    width: 200px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.ads {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 16px
+}
+
+.ad-item {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 10px;
+    border-radius: 8px;
+    width: 260px
+}
+
+
+/* Flash message */
+
+.flash {
+    margin: 12px auto;
+    padding: 10px 14px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 700px;
+    text-align: left
+}
+
+.flash.success {
+    background: #d4edda;
+    color: #155724
+}
+
+.flash.error {
+    background: #f8d7da;
+    color: #721c24
+}
+
+.flash.info {
+    background: #cce5ff;
+    color: #004085
+}
+
+
+/* Botones animados */
+
+.boton,
+.btn-editar,
+.btn-eliminar,
+.boton-cancelar {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.boton:hover,
+.btn-editar:hover,
+.btn-eliminar:hover,
+.boton-cancelar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+
+/* Modal entrada */
+
+.editar-modal {
+    animation: pop 0.18s ease-out both
+}
+
+@keyframes pop {
+    from {
+        transform: translate(-50%, -40%) scale(.96);
+        opacity: 0
+    }
+    to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1
+    }
+}
